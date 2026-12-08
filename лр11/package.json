@@ -1,0 +1,18 @@
+{
+  "name": "game_ball_js",
+  "version": "1.0.0",
+  "description": "Лабораторна робота 11. Гра «Розбий блоки» на NW.js",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nw src/",
+    "prod": "cd src && nwbuild --mode=build --glob=false --platform=win --arch=x64 --cacheDir=../cache --outDir=../dist .",
+    "build": "npm run prod"
+  },
+  "keywords": [],
+  "author": "Пісковець Д.",
+  "license": "ISC",
+  "devDependencies": {
+    "nw": "^0.121.0",
+    "nw-builder": "^4.28.0"
+  }
+}

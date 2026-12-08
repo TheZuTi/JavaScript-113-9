@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f8;
+  color: #102a42;
+}
+
+.section-center {
+  width: 90vw;
+  max-width: 500px;
+  margin: 80px auto 0;
+  background: #fff;
+  border-radius: 5px;
+  padding: 32px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #49a6e9;
+}
+
+/* модальне повідомлення */
+.alert {
+  text-align: center;
+  height: 20px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.alert-success {
+  color: #155724;
+  background: #d4edda;
+}
+
+.alert-danger {
+  color: #721c24;
+  background: #f8d7da;
+}
+
+.form-control {
+  display: flex;
+}
+
+#grocery {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  background: #f1f5f8;
+  font-size: 16px;
+}
+
+.submit-btn {
+  background: #a5d5f8;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.submit-btn:hover {
+  background: #49a6e9;
+  color: #fff;
+}
+
+.grocery-container {
+  margin-top: 32px;
+  visibility: hidden;
+}
+
+.show-container {
+  visibility: visible;
+}
+
+.grocery-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 16px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.grocery-item:hover {
+  background: #f1f5f8;
+}
+
+.title {
+  text-transform: capitalize;
+}
+
+.edit-btn,
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 0 4px;
+}
+
+.edit-btn {
+  color: #2e7d32;
+}
+
+.delete-btn {
+  color: #c62828;
+}
+
+.clear-btn {
+  display: block;
+  margin: 24px auto 0;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 15px;
+  cursor: pointer;
+}
